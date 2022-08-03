@@ -1,1 +1,1 @@
-Welcome to the P48Manager wiki!
+More detailed info can be found here in Documentation section.
