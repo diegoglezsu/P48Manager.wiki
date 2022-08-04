@@ -1,7 +1,7 @@
 # Intro 🤔 
 P48Manager is a desktop app which improves the management of P48Cierre files downloaded from ESIOS webpage. These files are XML files which show the energy production in many places. This info is shown in files with 'key-value' pairs wich describe 'hour-production' (Before 24th May 2022 hours went from 1 to 24, now each hour is divided in 4, so we can found values from 1 to 96).
 
-P48Manager has been developed using python due to the easiness of integration in every computer in the company (Java an other options were more dificult to set up in computers... 😞). The framework used was tkinter. A library which is cross-platform and very strong for developing simply graphic user interfaces.
+P48Manager has been developed using python due to the easiness of integration in every computer in the company (Java an other options were more dificult to set up in computers... 😞). The framework used was tkinter. A library which is cross-platform and very strong for developing simply graphic user interfaces. The link for tkinter documentation is [here](https://docs.python.org/es/3/library/tk.html).
 
 # Package Dependency Diagram 📦 
 ![package_dependency](https://user-images.githubusercontent.com/79643267/182563211-e1f14010-5068-4fae-8a0e-c09659286aed.png)
