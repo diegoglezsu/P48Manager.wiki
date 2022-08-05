@@ -14,8 +14,8 @@ P48Manager has been developed using python due to the easiness of integration in
 - **Cicles**: As we can read in the first and second line "These files are XML files which show the energy production in many places...". Here we can find these "many places". Files contain a lot of places but we only want the info of a restricted group, this group is here as an array.  
 
 # UML Design ✏️ 
-
+![uml_design](https://user-images.githubusercontent.com/79643267/183023253-a7139fb0-9581-4818-8446-b3b3693ce031.png)
 As we know python have dynamic typing so it is not restricting. We do not need interfaces or many other things but it is always very useful a good OOP design in order to get in touch with the software.
-![uml_design](https://user-images.githubusercontent.com/79643267/182584163-5adf6622-7570-4a46-bc29-46a5b7275d06.png)
+
 1. What I am looking for is to show that for example adding new parsers is basically add a new classes with methods called parse, and the same for new repository classes and painters...
 2. We are using a **strategy design pattern** because in classes which use a parser does not know which parser and for what file we are using or processing. They only call a method which its name is parse and this method does the work. Python offers us advantages like that in order to work more agile than other languages such as Java.   
