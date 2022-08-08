@@ -15,7 +15,7 @@ P48Manager has been developed using python due to the easiness of integration in
 
 # UML Design ✏️ 
 ![uml_design](https://user-images.githubusercontent.com/79643267/183023253-a7139fb0-9581-4818-8446-b3b3693ce031.png)
-As we know python have dynamic typing so it is not restricting. We do not need interfaces or many other things but it is always very useful a good OOP design in order to get in touch with the software.
+As we know python have dynamic typing so it is not restricting. We do not need interfaces or many other things but it is always very useful a good OOP design in order to get in touch with any software.
 
 1. What I am looking for is to show that for example adding new parsers is basically add a new classes with methods called parse, and the same for new repository classes and painters...
-2. We are using a **strategy design pattern** because in classes which use a parser does not know which parser and for what file we are using or processing. They only call a method which its name is parse and this method does the work. Python offers us advantages like that in order to work more agile than other languages such as Java.   
+2. We are using a **strategy design pattern**. This pattern is known to define an algorithm family where each one is interchangeable. Also they are independent from clients that use them. MainWndow for example uses a parse but it does not know if his parse is for P48Cierre files or for any other type of files. The same happens with the painter or with the repository.
